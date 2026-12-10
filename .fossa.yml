@@ -1,0 +1,22 @@
+version: 3
+
+telemetry:
+  scope: "off"
+
+project:
+  id: ami-devx-code-pipeline-ispw-generate
+  name: AMI-DevX-Code-Pipeline-Ispw-Generate
+  team: AMI-DevX-Code-Pipeline-Team
+  url: https://github.com/bmc-compuware/ispw-generate
+  releaseGroup:
+    name: AMI-DevX-Code-Pipeline
+    release: "26.3.01"
+
+vendoredDependencies:
+  licenseScanPathFilters:
+    exclude:
+      - "**/test/**"
+      - "**/test/*"
+      - "**/node_modules/**"
+      - "**/dist/**"
+      - "**/out/**"
